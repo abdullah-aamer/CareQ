@@ -222,7 +222,7 @@ function banner(offline = false) {
     ? "Connection lost. Showing the last available information. Retrying…"
     : (state.demo
         ? "Practice mode · 10:00 AM PKT · Separate database"
-        : "Academic clinic · Rawalpindi, Pakistan") +
+        : "CareQ teaching clinic") +
       " · Use fictional details only. No bookings are sent to external clinics.";
 }
 function hydrate(data, force = false) {
@@ -530,7 +530,7 @@ function receipt(v, title) {
         ? "Use this token to follow today’s queue."
         : "Keep your reference and check in on the visit date to get a digital token.") +
       "</p>" +
-      '<div class="note">CareQ teaching clinic · Rawalpindi. This visit exists only in your local CareQ database.</div>' +
+      '<div class="note">Your booking is saved only in this CareQ demo.</div>' +
       button("close", "Done"),
   );
 }
@@ -648,13 +648,13 @@ function times() {
     "<h2>Clinic hours</h2>" +
       section(
         "clock",
-        "Daily · Pakistan time",
+        "Daily · UTC+5",
         "10:00 AM – 3:00 PM<br>6:00 PM – midnight",
       ) +
       section(
-        "pin",
-        "Rawalpindi, Pakistan",
-        "Single-physician teaching clinic",
+        "ticket",
+        "Check in at reception",
+        "Get your digital token when you arrive.",
       ) +
       link("clinic", "Clinic information & directions"),
   );
@@ -686,7 +686,7 @@ function heading(
   title,
   subtitle,
   actions = "",
-  eyebrow = "CareQ · Rawalpindi",
+  eyebrow = "CareQ · Clinic portal",
 ) {
   return (
     '<div class="workspaceHead"><div><div class="eyebrow">' +
@@ -983,13 +983,13 @@ function clinicPage() {
   return (
     heading(
       "Clinic information",
-      "Rawalpindi, Punjab · Pakistan",
+      "Consultation hours, appointments and directory",
       button("book", "Book a teaching visit"),
     ) +
     split(
       box(
         '<div class="venue"><h2>CareQ teaching clinic</h2><p>Our appointments are for one general physician in an academic simulation. They stay in CareQ. For a real visit, contact a clinic directly.</p></div>' +
-          "<h3>Local reference directory</h3><p>Independent facilities for location research only. CareQ has no affiliation or booking connection with these providers. Confirm details before travel.</p>",
+          "<h3>Clinic directory · Rawalpindi</h3><p>Independent facilities for location research only. CareQ has no affiliation or booking connection with these providers. Confirm details before travel.</p>",
       ) + directory,
       box(
         "<h2>Teaching clinic hours</h2>" +
