@@ -1,0 +1,63 @@
+test_01_account (test_clinic.Flow.test_01_account)
+Register a patient, log out, reject bad credentials and log back in. ... ok
+test_02_book (test_clinic.Flow.test_02_book)
+A reservation returns a private reference without a token. ... ok
+test_03_duplicate (test_clinic.Flow.test_03_duplicate)
+Normalize Pakistani mobile formats and reject a second active visit. ... ok
+test_04_reschedule (test_clinic.Flow.test_04_reschedule)
+Move a booking, keeping the reference; cancellation frees the date. ... ok
+test_05_checkin (test_clinic.Flow.test_05_checkin)
+Only reception can issue a single token on the booked day. ... ok
+test_06_walk_order (test_clinic.Flow.test_06_walk_order)
+An earlier walk-in precedes a later arrival regardless of booking time. ... ok
+test_07_wait (test_clinic.Flow.test_07_wait)
+Public view hides identity and estimates change after completion. ... ok
+test_08_pause (test_clinic.Flow.test_08_pause)
+Pause hides estimates, blocks calls and supports delay after resume. ... ok
+test_09_skip (test_clinic.Flow.test_09_skip)
+Restore a missed patient at the tail with the original token. ... ok
+test_10_ownership (test_clinic.Flow.test_10_ownership)
+A patient cannot view private fields or modify another account's visit. ... ok
+test_11_capacity (test_clinic.Flow.test_11_capacity)
+Three arrivals fill the window; reject an additional booking. ... ok
+test_12_time (test_clinic.Flow.test_12_time)
+Reject out-of-range dates, invalid windows, breaks and early check-ins. ... ok
+test_13_rollover (test_clinic.Flow.test_13_rollover)
+At midnight unfinished visits expire and numbering restarts. ... ok
+test_14_restart (test_clinic.Flow.test_14_restart)
+A new application instance recovers patient, visit, queue and service. ... ok
+test_15_concurrent (test_clinic.Flow.test_15_concurrent)
+Two reception sessions race to check in one appointment. ... ok
+test_16_boundaries (test_clinic.Flow.test_16_boundaries)
+Reject missing CSRF, anonymous writes, malformed input and unknown references. ... ok
+test_17_distinct_concurrent (test_clinic.Flow.test_17_distinct_concurrent)
+Two arrivals at once receive different daily numbers. ... ok
+test_18_late_and_assisted (test_clinic.Flow.test_18_late_and_assisted)
+Late assisted arrivals join the tail; tracking reveals no contact fields. ... ok
+test_19_session_edges (test_clinic.Flow.test_19_session_edges)
+Wait calculation accounts for the afternoon break and midnight. ... ok
+test_20_rate_limit (test_clinic.Flow.test_20_rate_limit)
+Repeated failed attempts are limited without changing an active session. ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 5.050s
+
+OK
+
+Browser integration, Playwright / Chromium, local Waitress, temporary data
+PASS  Patient registration, booking and reschedule
+PASS  Receptionist session, two walk-ins and booked check-in
+PASS  Doctor calls, automatic queue refresh, anonymous tracking and wait change
+PASS  Pause, resume, delay, skip, rejoin and logout
+PASS  Directory and layout checks at 360, 390, 768, 1024 and 1360 pixels
+PASS  No uncaught browser errors
+
+Local verification | 19 December 2026 | Linux | Python 3.12.16
+Flask 3.1.2, Waitress 3.0.2. Fresh virtual environment installed via requirements.txt.
+First launch and restart with isolated storage. Each test included GET /health.
+PASS Practice 1, empty status endpoint, 50 sequential local GETs, p95 1.32 ms
+PASS Practice 2, empty status endpoint, 50 sequential local GETs, p95 1.23 ms
+PASS Standard 1, empty status endpoint, 50 sequential local GETs, p95 1.36 ms
+PASS Standard 2, empty status endpoint, 50 sequential local GETs, p95 1.56 ms
+These measurements include local HTTP, not browser rendering, public network or production load.
+Windows batch launcher reviewed only. External map rendering and GitHub publication unverified.
