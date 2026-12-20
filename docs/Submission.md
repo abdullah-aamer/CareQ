@@ -1,30 +1,25 @@
-# Submission checklist
+# CareQ submission record
 
-The intended repository is [abdullah-aamer/CareQ](https://github.com/abdullah-aamer/CareQ). The address is a planned destination until the owner creates it. The course brief header says 20 December 2026. A later paragraph gives an inconsistent 2025 date. Check the instructor’s latest notice for the exact cutoff.
+**20 December 2026** · NUTECH · BSCS 25-C · Software Engineering
 
-## Publish the code
+[Public repository](https://github.com/abdullah-aamer/CareQ) · [Requirements specification](CareQ-SRS.pdf) · [Editable report](CareQ-SRS.docx) · [Automated checks](https://github.com/abdullah-aamer/CareQ/actions) · [Demonstration guide](Presentation-and-demo.md)
 
-1. Sign in as **abdullah-aamer**. Create a **public** repository named **CareQ**. Leave GitHub’s initial README, license and gitignore options unchecked.
-2. Extract the project ZIP. Open the inner folder containing `README.md`, `run.py` and `requirements.txt`. Upload those contents at the repository root. Avoid uploading only the ZIP or an extra wrapper directory. Include the hidden `.github` and `.gitignore` entries. To preserve dotfiles reliably, use the Git instructions below.
-3. Confirm the repository renders the README and image, shows the tests and docs folders, and contains the workflow. Open the link from a signed-out browser to confirm the public source is visible.
-4. Under **Settings → Collaborators → Add people**, invite **saimayasmeen4** and the other three team members using their verified usernames. Confirm the invitation status. The brief requires all four invitations. Sharing only the link does not add collaborators.
-5. Review the Actions run if enabled. Download a clean copy and start the application using the README. This is a local demo project. Publishing code does not start Flask.
-6. Update Section 7.2 of the Word report once the URL and collaborator statuses are known. Record pending invitations honestly. Export an updated PDF if required. Keep registration numbers in the instructor copy only.
-7. Submit the SRS and the public repository link through the channel assigned by the instructor. Bring the working local application for the demonstration. Avoid uploading credentials, personal data, database files or a local environment.
+## Published work
 
-### Terminal alternative for an empty remote
+The default branch, `main`, contains the Flask application, SQLite schema, Windows launcher, test suites, diagrams, screenshots and documentation. The [first GitHub Actions run](https://github.com/abdullah-aamer/CareQ/actions/runs/50601217647) passed the backend tests and the Chromium browser scenario. The public archive contains 46 files. The instructor copy with registration numbers stays private.
 
-Run these commands from the extracted project folder using Git with your own account authentication.
+## Collaborator status on 20 December
 
-```bash
-git init -b main
-git add .
-git status
-git commit -m "Add CareQ clinic booking, queue management, tests and SRS"
-git remote add origin https://github.com/abdullah-aamer/CareQ.git
-git push -u origin main
-```
+| Participant | GitHub status |
+| --- | --- |
+| Muhammad Abdullah Bin Aamer | Repository owner, `abdullah-aamer` |
+| Ms. Saima Yasmeen | Invited as `saimayasmeen4`, awaiting acceptance |
+| Muhammad Kabeer Atif, Wahab Ali Taimoor and Haseeb Ullah | No invitations sent |
 
-Use the actual repository name if you choose a different one. Do not force-push over existing work.
+The course brief asks for all three teammates and the instructor as collaborators. The teammate invitations remain outstanding.
 
-[GitHub file upload guide](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) · [Inviting collaborators](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)
+## Submission and demonstration
+
+1. Send the private instructor PDF and the public repository link through the assigned submission channel. Section 7.2 records the repository and collaborator status.
+2. For the local demonstration, follow the [Windows instructions](../README.md#start-on-windows). Choose practice mode and use fictional records. Run the patient, receptionist and doctor sessions in separate browser profiles.
+3. Demonstrate a reservation, check-in, token assignment, call and completion. Show how the public queue changes and how a restart preserves the data. GitHub hosts the source code. The application runs locally on the demonstration computer.
