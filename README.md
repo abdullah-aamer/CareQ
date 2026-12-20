@@ -1,12 +1,29 @@
-# CareQ
+# CareQ | Clinic Appointment and Patient Queue Management
 
-**Smart Appointment and Digital Token Management System with Live Queue Tracking**
+[![CareQ automated tests](https://github.com/abdullah-aamer/CareQ/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/abdullah-aamer/CareQ/actions/workflows/check.yml)
 
-CareQ helps a single-physician clinic manage appointments and walk-ins in one queue. Patients reserve an arrival window, receive a digital token at check-in and track their turn. Reception manages arrivals, and the doctor calls the next patient. The waiting room display updates automatically.
+CareQ is a **clinic appointment booking and digital token system** built with Python, Flask and SQLite. It brings booked patients and walk-ins into one live queue. Patients can follow their place in line without asking reception for an update.
 
-![CareQ home page with booking, tracking and three role portals](docs/screenshots/home.png)
+[Windows setup](#start-on-windows) · [Terminal setup](#run-from-a-terminal) · [Try a visit](#try-one-complete-visit) · [Requirements PDF](docs/CareQ-SRS.pdf) · [Screenshots](docs/screenshots/)
 
-**Academic use only.** Use fictional data. No booking is transmitted to any listed clinic. CareQ is an independent student project and has no affiliation with similarly named products or with the facilities in its directory.
+![CareQ home page showing booking, digital token tracking and patient, receptionist and doctor portals](docs/screenshots/home.png)
+
+## How the queue works
+
+A booking reserves an arrival window. Reception assigns a token at check-in, so a walk-in who arrived first keeps their place. If the doctor calls a patient who is away, reception can return that token to the end of the queue.
+
+| Portal | What you can do |
+| --- | --- |
+| **Patient** | Book, reschedule or cancel a visit. Track your digital token, people ahead and estimated wait. |
+| **Reception** | Find reservations, check in arrivals and issue tokens to walk-ins. |
+| **Doctor** | Call the next patient, record a delay, pause the queue and finish a consultation. |
+| **Waiting room** | Follow the current token and upcoming turns on a display that omits patient names. |
+
+| [Reception desk](docs/screenshots/reception.png) | [Live queue](docs/screenshots/queue.png) |
+| --- | --- |
+| ![Reception dashboard with walk-ins and reserved visits](docs/screenshots/reception.png) | ![Public token display with the current and next patients identified by token](docs/screenshots/queue.png) |
+
+**Classroom demonstration.** Use fictional patient details only. CareQ runs locally for a single physician. The facilities listed in the example directory have no booking connection or affiliation with this project.
 
 ## Start on Windows
 
@@ -94,7 +111,7 @@ The browser test launches a private temporary Waitress instance. To update the s
 
 | File | Purpose |
 | --- | --- |
-| [SRS in PDF](docs/CareQ-SRS.pdf) · [Editable SRS](docs/CareQ-SRS.docx) | Specification in the ten-section course format |
+| [SRS in PDF](docs/CareQ-SRS.pdf) · [Editable SRS](docs/CareQ-SRS.docx) | Requirements, architecture, test cases, deployment and a link to the source notes |
 | [Presentation and demonstration](docs/Presentation-and-demo.md) | Four-person oral presentation, rehearsal and viva questions |
 | [Test evidence](docs/test-results.txt) | Recorded backend, browser and launcher checks |
 | [Design diagrams](docs/diagrams/) | Wireframes, architecture, system flow, database design and UML |
@@ -108,4 +125,4 @@ The browser test launches a private temporary Waitress instance. To update the s
 
 National University of Technology (NUTECH), Department of Computer Science. Software Engineering, BSCS 25-C, Fall 2026. Instructor **Ms. Saima Yasmeen**.
 
-Muhammad Abdullah Bin Aamer · Muhammad Kabeer Atif · Wahab Ali Taimoor · Haseeb Ullah
+[Muhammad Abdullah Bin Aamer](https://github.com/abdullah-aamer) · [Muhammad Kabeer Atif](https://github.com/KabeerAtif-7) · Wahab Ali Taimoor · Haseeb Ullah
