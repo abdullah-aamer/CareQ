@@ -13,10 +13,11 @@ The default branch, `main`, contains the Flask application, SQLite schema, Windo
 | Participant | GitHub status |
 | --- | --- |
 | Muhammad Abdullah Bin Aamer | Repository owner, `abdullah-aamer` |
-| Ms. Saima Yasmeen | Invited as `saimayasmeen4`, awaiting acceptance |
-| Muhammad Kabeer Atif, Wahab Ali Taimoor and Haseeb Ullah | No invitations sent |
+| Ms. Saima Yasmeen | Invitation sent to `saimayasmeen4` |
+| Muhammad Kabeer Atif | Invitation sent to `KabeerAtif-7` |
+| Wahab Ali Taimoor and Haseeb Ullah | No invitations sent |
 
-The course brief asks for all three teammates and the instructor as collaborators. The teammate invitations remain outstanding.
+The course brief asks for all three teammates and the instructor as collaborators. Invitations for Wahab Ali Taimoor and Haseeb Ullah remain outstanding.
 
 ## Submission and demonstration
 
