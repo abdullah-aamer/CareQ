@@ -1,8 +1,8 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-echo CareQ - Rawalpindi - academic application
-echo 1. Standard mode - Pakistan time
+echo CareQ - Clinic appointments and live queue
+echo 1. Standard mode - current time (UTC+5)
 echo 2. Practice mode - separate data, clinic time fixed at 10 AM for demonstrations
 choice /c 12 /n /m "Select mode (1/2): "
 set "MODE="

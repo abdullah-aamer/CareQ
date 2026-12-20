@@ -2,7 +2,7 @@
 
 **Smart Appointment and Digital Token Management System with Live Queue Tracking**
 
-A local, single-physician teaching clinic for Rawalpindi, Pakistan. Patients reserve an arrival window and receive a reference. Reception issues a daily token after check-in. Walk-ins join the same line. The doctor calls the first waiting patient, and the public display updates automatically.
+CareQ helps a single-physician clinic manage appointments and walk-ins in one queue. Patients reserve an arrival window, receive a digital token at check-in and track their turn. Reception manages arrivals, and the doctor calls the next patient. The waiting room display updates automatically.
 
 ![CareQ home page with booking, tracking and three role portals](docs/screenshots/home.png)
 
@@ -11,14 +11,14 @@ A local, single-physician teaching clinic for Rawalpindi, Pakistan. Patients res
 ## Start on Windows
 
 1. Install [Python 3.12](https://www.python.org/downloads/), including the Python launcher. Extract the whole ZIP before running it.
-2. Double-click **Start-Windows.bat**. Choose **2** for a classroom demonstration at any hour. Choose **1** for the actual Pakistan clock. Internet access is needed for the first dependency installation.
+2. Double-click **Start-Windows.bat**. Choose **2** for a classroom demonstration at any hour. Choose **1** to use the current time (UTC+5). Internet access is needed for the first dependency installation.
 3. On first launch in each mode, choose and confirm a doctor password, then a receptionist password. Use different passwords of 8–128 characters. Characters are hidden while typing. Keep these local.
 4. Keep the terminal open. The browser opens automatically. If needed, use the address below. Press Ctrl+C in the terminal to stop.
 
 | Mode | Address | Clock | Storage under your home folder |
 | --- | --- | --- | --- |
-| Practice | [127.0.0.1:5051](http://127.0.0.1:5051/) | Today's PKT date, time fixed at 10 AM | `.careq/demo` |
-| Standard | [127.0.0.1:5050](http://127.0.0.1:5050/) | Real Pakistan time, UTC+5 | `.careq/main` |
+| Practice | [127.0.0.1:5051](http://127.0.0.1:5051/) | Today’s date at 10 AM (UTC+5) | `.careq/demo` |
+| Standard | [127.0.0.1:5050](http://127.0.0.1:5050/) | Current time (UTC+5) | `.careq/main` |
 
 Practice also saves real changes to its own local SQLite file. Both modes start empty. There are no built-in production passwords or hardcoded live token numbers. Test fixtures are temporary and cannot sign in to your installation.
 
@@ -54,6 +54,8 @@ Omit `--demo` for standard mode. Use `--port 5052` to choose another port. Run t
 A single browser profile shares a login across tabs. Use separate profiles or browsers to show several roles at once. Alternatively, use the account menu to switch logins sequentially.
 
 ## Operating rules
+
+The demo uses Pakistan Standard Time (PKT, UTC+5) and validates Pakistani mobile numbers. The clinic directory contains examples from Rawalpindi. The directory and booking system operate independently.
 
 - Consultations run daily from 10 AM to 3 PM and 6 PM to midnight PKT. The week's selectable dates start today. A 30-minute window can accept three reservations while it remains open.
 - One mobile can have one active visit per date. An appointment can be moved or cancelled before check-in. A confirmed arrival takes its position at reception, even if the patient is early or late on the same date.
@@ -98,7 +100,7 @@ The browser test launches a private temporary Waitress instance. To update the s
 | [Design diagrams](docs/diagrams/) | Wireframes, architecture, system flow, database design and UML |
 | [Screenshots](docs/screenshots/) | Running interface at multiple screen widths |
 | [Research and source notes](docs/Research.md) | Provider references, map links, license and limitations |
-| [Submission checklist](docs/Submission.md) | Publishing and collaborator steps |
+| [Submission checklist](docs/Submission.md) | Repository and collaborator status |
 | [Server](app.py) · [Rules](clinic.py) · [Schema](schema.sql) | Application factory, domain logic and storage |
 | [Browser client](static/app.js) · [Styles](static/style.css) | Dashboard interactions, polling and responsive design |
 
