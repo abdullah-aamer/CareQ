@@ -15,7 +15,7 @@ Allow six minutes. The roles below are suggested speaking assignments, not a rec
 
 “A patient books for 10:30 and arrives to find two people already at the desk. Is the patient first because they booked, or third because two people have checked in? Our solution separates an arrival window from the order of service. It gives the patient a reference at booking and creates a numbered place only after arrival.”
 
-Open **Clinic info**. Point out the Rawalpindi hours and local reference directory. State that the teaching application has no booking connection with those facilities. Return Home.
+Open **Clinic info**. Explain the clinic hours and show one example from the Rawalpindi directory. State that the teaching application has no booking connection with those facilities. Return Home.
 
 ## 1:00–2:15 · Muhammad Kabeer Atif
 
